@@ -1,7 +1,7 @@
 channels==4.0.0
 daphne==4.2.2
 deepgram-sdk>=7.7.0,<8.0.0
-django==5.2.17
+django==5.2.20
 django-cors-headers==4.3.1
 PyJWT==2.15.0
 python-dotenv==1.2.2
